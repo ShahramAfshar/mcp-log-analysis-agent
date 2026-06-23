@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\LogAgent.AgentClient\\LogAgent.AgentClient.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\LogAgent.McpServer\\LogAgent.McpServer.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

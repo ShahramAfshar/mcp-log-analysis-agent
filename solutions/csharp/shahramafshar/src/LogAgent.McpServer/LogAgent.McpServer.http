@@ -1,0 +1,6 @@
+@LogAgent.McpServer_HostAddress = http://localhost:5143
+
+GET {{LogAgent.McpServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

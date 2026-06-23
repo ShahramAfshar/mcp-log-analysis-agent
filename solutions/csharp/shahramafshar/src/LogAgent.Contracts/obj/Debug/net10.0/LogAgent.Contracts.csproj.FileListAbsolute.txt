@@ -1,0 +1,11 @@
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\bin\Debug\net10.0\LogAgent.Contracts.deps.json
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\bin\Debug\net10.0\LogAgent.Contracts.dll
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\bin\Debug\net10.0\LogAgent.Contracts.pdb
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\LogAgent.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\LogAgent.Contracts.AssemblyInfoInputs.cache
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\LogAgent.Contracts.AssemblyInfo.cs
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\LogAgent.Contracts.csproj.CoreCompileInputs.cache
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\LogAgent.Contracts.dll
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\refint\LogAgent.Contracts.dll
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\LogAgent.Contracts.pdb
+D:\project\dotinChallange\LogAgent\src\LogAgent.Contracts\obj\Debug\net10.0\ref\LogAgent.Contracts.dll

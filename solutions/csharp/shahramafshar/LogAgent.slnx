@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LogAgent.AgentClient/LogAgent.AgentClient.csproj" />
+    <Project Path="src/LogAgent.Contracts/LogAgent.Contracts.csproj" />
+    <Project Path="src/LogAgent.McpServer/LogAgent.McpServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LogAgent.AgentClient.Tests/LogAgent.AgentClient.Tests.csproj" />
+  </Folder>
+</Solution>
